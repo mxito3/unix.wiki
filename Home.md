@@ -42,7 +42,7 @@
 -ge	检测左边的数是否大于等于右边的，如果是，则返回 true。	[ $a -ge $b ] 返回 false。
 -le	检测左边的数是否小于等于右边的，如果是，则返回 true。	[ $a -le $b ] 返回 true。
   ### 4. 布尔运算符
-!	非运算，表达式为 true 则返回 false，否则返回 true。	[ ! false ] 返回 true。
+!	非运算，表达式为 true 则返回 false，否则返回 true。	[ ! false ] 返回 true。\n\t
 -o	或运算，有一个表达式为 true 则返回 true。	[ $a -lt 20 -o $b -gt 100 ] 返回 true。
 -a	与运算，两个表达式都为 true 才返回 true。	[ $a -lt 20 -a $b -gt 100 ] 返回 false。
   ### 5.逻辑运算符
