@@ -42,18 +42,18 @@
          -ge	检测左边的数是否大于等于右边的，如果是，则返回 true。	[ $a -ge $b ] 返回 false。
          -le	检测左边的数是否小于等于右边的，如果是，则返回 true。	[ $a -le $b ] 返回 true。
   ### 4. 布尔运算符
-!	非运算，表达式为 true 则返回 false，否则返回 true。	[ ! false ] 返回 true。\n\t
--o	或运算，有一个表达式为 true 则返回 true。	[ $a -lt 20 -o $b -gt 100 ] 返回 true。
--a	与运算，两个表达式都为 true 才返回 true。	[ $a -lt 20 -a $b -gt 100 ] 返回 false。
+         !	非运算，表达式为 true 则返回 false，否则返回 true。	[ ! false ] 返回 true。\n\t
+         -o	或运算，有一个表达式为 true 则返回 true。	[ $a -lt 20 -o $b -gt 100 ] 返回 true。
+         -a	与运算，两个表达式都为 true 才返回 true。	[ $a -lt 20 -a $b -gt 100 ] 返回 false。
   ### 5.逻辑运算符
-&&	逻辑的 AND	[[ $a -lt 100 && $b -gt 100 ]] 返回 false
-||	逻辑的 OR	[[ $a -lt 100 || $b -gt 100 ]] 返回 true
+         &&	逻辑的 AND	[[ $a -lt 100 && $b -gt 100 ]] 返回 false
+         ||	逻辑的 OR	[[ $a -lt 100 || $b -gt 100 ]] 返回 true
   ### 6.字符串运算符
-=	检测两个字符串是否相等，相等返回 true。	[ $a = $b ] 返回 false。
-!=	检测两个字符串是否相等，不相等返回 true。	[ $a != $b ] 返回 true。
--z	检测字符串长度是否为0，为0返回 true。	[ -z $a ] 返回 false。
--n	检测字符串长度是否为0，不为0返回 true。	[ -n $a ] 返回 true。
-str	检测字符串是否为空，不为空返回 true。	[ $a ] 返回 true。 
+         =	检测两个字符串是否相等，相等返回 true。	[ $a = $b ] 返回 false。
+         !=	检测两个字符串是否相等，不相等返回 true。	[ $a != $b ] 返回 true。
+         -z	检测字符串长度是否为0，为0返回 true。	[ -z $a ] 返回 false。
+         -n	检测字符串长度是否为0，不为0返回 true。	[ -n $a ] 返回 true。
+         str	检测字符串是否为空，不为空返回 true。	[ $a ] 返回 true。 
       
 
 
