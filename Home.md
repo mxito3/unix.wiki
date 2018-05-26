@@ -35,12 +35,12 @@
          [ $a == $b ] 比较两个数字是否相等，返回true/false([]中间必须有一对空格)
         
   ### 3. 关系运算符(不支持字符串，除非字符串的值是数字)
--eq	检测两个数是否相等，相等返回 true。	[ $a -eq $b ] 返回 false。
--ne	检测两个数是否不相等，不相等返回 true。	[ $a -ne $b ] 返回 true。
--gt	检测左边的数是否大于右边的，如果是，则返回 true。	[ $a -gt $b ] 返回 false。
--lt	检测左边的数是否小于右边的，如果是，则返回 true。	[ $a -lt $b ] 返回 true。
--ge	检测左边的数是否大于等于右边的，如果是，则返回 true。	[ $a -ge $b ] 返回 false。
--le	检测左边的数是否小于等于右边的，如果是，则返回 true。	[ $a -le $b ] 返回 true。
+         -eq	检测两个数是否相等，相等返回 true。	[ $a -eq $b ] 返回 false。
+         -ne	检测两个数是否不相等，不相等返回 true。	[ $a -ne $b ] 返回 true。
+         -gt	检测左边的数是否大于右边的，如果是，则返回 true。	[ $a -gt $b ] 返回 false。
+         -lt	检测左边的数是否小于右边的，如果是，则返回 true。	[ $a -lt $b ] 返回 true。
+         -ge	检测左边的数是否大于等于右边的，如果是，则返回 true。	[ $a -ge $b ] 返回 false。
+         -le	检测左边的数是否小于等于右边的，如果是，则返回 true。	[ $a -le $b ] 返回 true。
   ### 4. 布尔运算符
 !	非运算，表达式为 true 则返回 false，否则返回 true。	[ ! false ] 返回 true。\n\t
 -o	或运算，有一个表达式为 true 则返回 true。	[ $a -lt 20 -o $b -gt 100 ] 返回 true。
