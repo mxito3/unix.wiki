@@ -1,4 +1,4 @@
-                                                     # shell
+                                                    #  shell
 ## 一. shell执行方式
   ### 1. 可执行文件
   ### 2. /bin/bash file.sh
@@ -27,10 +27,33 @@
   ### 5. 获取数组长度
         ${#array_name[*]}
 ## 五. 基本运算符
-      1. 原生shell不支持算数运算，一般用expr/awk
+  ### 1. 原生shell不支持算数运算，一般用expr/awk
          eg:echo `expr 1 + 2`(操作数之间有空格)
-      2. 算数运算符
+            val=`expr $a \* $b`
+             echo "a * b : $val"
+  ### 2. 算数运算符
          [ $a == $b ] 比较两个数字是否相等，返回true/false([]中间必须有一对空格)
+        
+  ### 3. 关系运算符(不支持字符串，除非字符串的值是数字)
+-eq	检测两个数是否相等，相等返回 true。	[ $a -eq $b ] 返回 false。
+-ne	检测两个数是否不相等，不相等返回 true。	[ $a -ne $b ] 返回 true。
+-gt	检测左边的数是否大于右边的，如果是，则返回 true。	[ $a -gt $b ] 返回 false。
+-lt	检测左边的数是否小于右边的，如果是，则返回 true。	[ $a -lt $b ] 返回 true。
+-ge	检测左边的数是否大于等于右边的，如果是，则返回 true。	[ $a -ge $b ] 返回 false。
+-le	检测左边的数是否小于等于右边的，如果是，则返回 true。	[ $a -le $b ] 返回 true。
+  ### 4. 布尔运算符
+!	非运算，表达式为 true 则返回 false，否则返回 true。	[ ! false ] 返回 true。
+-o	或运算，有一个表达式为 true 则返回 true。	[ $a -lt 20 -o $b -gt 100 ] 返回 true。
+-a	与运算，两个表达式都为 true 才返回 true。	[ $a -lt 20 -a $b -gt 100 ] 返回 false。
+  ### 5.逻辑运算符
+&&	逻辑的 AND	[[ $a -lt 100 && $b -gt 100 ]] 返回 false
+||	逻辑的 OR	[[ $a -lt 100 || $b -gt 100 ]] 返回 true
+  ### 6.字符串运算符
+=	检测两个字符串是否相等，相等返回 true。	[ $a = $b ] 返回 false。
+!=	检测两个字符串是否相等，不相等返回 true。	[ $a != $b ] 返回 true。
+-z	检测字符串长度是否为0，为0返回 true。	[ -z $a ] 返回 false。
+-n	检测字符串长度是否为0，不为0返回 true。	[ -n $a ] 返回 true。
+str	检测字符串是否为空，不为空返回 true。	[ $a ] 返回 true。 
       
 
 
