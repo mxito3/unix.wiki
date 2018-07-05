@@ -68,6 +68,8 @@
            `expr $num +1`
            4.执行表达式
            $(cat library|wc -l) 
+           5.输出匹配的行的行号(grep -n)
+             cat library|grep -n ^content
            
 
 
