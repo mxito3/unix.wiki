@@ -54,7 +54,17 @@
          -z	检测字符串长度是否为0，为0返回 true。	[ -z $a ] 返回 false。
          -n	检测字符串长度是否为0，不为0返回 true。	[ -n $a ] 返回 true。
          str	检测字符串是否为空，不为空返回 true。	[ $a ] 返回 true。 
-      
+## 六.其他东西
+         1.换行：echo -e "\n"  //必须有\n
+         2.if
+           if condition
+           then
+               condition1
+           elif 
+               condition2
+           fi
+           注意：if里面关于变量值的判断加$,==判断两个值是否相等，==两边要求有空格
+
 
 
 
