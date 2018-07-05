@@ -70,7 +70,8 @@
            $(cat library|wc -l) 
            5.输出匹配的行的行号(grep -n)
              cat library|grep -n ^content
-           
+           6.替换文件某一行
+            sed "14c $he" library library文件的第十四行
 
 
 
